@@ -11,3 +11,6 @@ Gap finder | 3–5 h | Similarity range; coverage check yes/no
 Zetaris + Meterless | 4–8 h | Depends on their docs; the biggest unknown
 Front end | 6–10 h | Stack; how the paper map looks
 
+Provider and model: 
+- one capable model to get a baseline that works, then -> cheaper, faster model
+- possible second model: grading agent (critic)
