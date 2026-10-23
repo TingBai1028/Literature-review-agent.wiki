@@ -1,0 +1,8 @@
+- function that every agent calls when it needs the model
+- agent give llm wrapper: instructions(/prompts), input(e.g. group of papers), answer schema
+- wrapper sents reqeust to nightshift using the open ai client, with the url, token and model name form config
+- asks for JSON that matches the requried schema
+- checks the reply with Pydantic(python libary for data validation), if broken fields, retries once and tells the model what was wrong
+- stops waiting after a timeout
+- logs which model answered and how many tokens it used. (for NVIDIA price and token budget)
+- keeps screts out of logs
