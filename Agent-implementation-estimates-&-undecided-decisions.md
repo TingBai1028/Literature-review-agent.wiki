@@ -12,7 +12,10 @@ Zetaris + Meterless | 4–8 h | Depends on their docs; the biggest unknown
 Front end | 6–10 h | Stack; how the paper map looks
 
 Provider and model: 
-- one capable model to get a baseline that works, then -> cheaper, faster model
+- provider / ai gateway: nightshift by Meterless: every agent sents its LLM calls there, nightshift forwards them to the actual model.
+- model: Nemotron 3 super, reasons:
+  - speed: use only 12b params per token, so it answers faster than its size suggests.
+  - context: super's window is larger than token reqruied for this project (262k tokens)
+  - quality: nvidia built it for agentic reasoning, which suits for finding conenctions and gaps.
+- one capable model to get a baseline that works, then -> cheaper, faster model later in the optimisation stage.
 - possible second model: grading agent (critic)
-- Choose Nemotron family?
-- need to use nightshift by Meterless as an AI gateway/provider: every agent sents its LLM calls there, nightshift forwards them to the actual model.
