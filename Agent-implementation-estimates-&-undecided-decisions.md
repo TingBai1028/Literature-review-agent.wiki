@@ -15,4 +15,4 @@ Provider and model:
 - one capable model to get a baseline that works, then -> cheaper, faster model
 - possible second model: grading agent (critic)
 - Choose Nemotron family?
-- need to use nightshift by Meterless as an AI gateway.
+- need to use nightshift by Meterless as an AI gateway/provider: every agent sents its LLM calls there, nightshift forwards them to the actual model.
