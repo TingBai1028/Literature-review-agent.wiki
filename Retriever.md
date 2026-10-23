@@ -1,0 +1,6 @@
+- Done 10.24 9am
+- searching: openalex api
+- no duplicates
+- ranking: 70% relevance, 30% citations per year, papers without an abstract are dropped
+- summary for human review
+- pending: mannual check after setup nightshift api
