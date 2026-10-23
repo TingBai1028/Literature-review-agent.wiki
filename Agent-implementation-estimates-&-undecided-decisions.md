@@ -14,3 +14,5 @@ Front end | 6–10 h | Stack; how the paper map looks
 Provider and model: 
 - one capable model to get a baseline that works, then -> cheaper, faster model
 - possible second model: grading agent (critic)
+- Choose Nemotron family?
+- need to use nightshift by Meterless as an AI gateway.
