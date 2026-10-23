@@ -1,0 +1,5 @@
+- Done by 10.24 9am
+- check topics
+- model defults, paper limit, token budget
+- number of queries, normal 2, medium 3, high and ultra 4
+- plan reason in the trace.
