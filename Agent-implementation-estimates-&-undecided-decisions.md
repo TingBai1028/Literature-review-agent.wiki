@@ -1,0 +1,13 @@
+
+Part | Time | Decisions still open
+-- | -- | --
+LLM wrapper (do first) | 1 h | Provider and model
+Planner | 1–2 h | How to judge “no topic”; filter or rank by citations
+Retriever | 3–5 h | Which APIs; ranking; PDF library; school login (licence check)
+Clusterer | 4–6 h | Embedding model; what to embed; outliers; confirm 0.7
+Grading agent | 2–3 h | Same or different model; after a failed redo, warn or ask the user
+Connection finder | 3–5 h | Which pairs to compare; connection types; between-cluster method
+Gap finder | 3–5 h | Similarity range; coverage check yes/no
+Zetaris + Meterless | 4–8 h | Depends on their docs; the biggest unknown
+Front end | 6–10 h | Stack; how the paper map looks
+
