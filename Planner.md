@@ -3,3 +3,4 @@
 - model defults, paper limit, token budget
 - number of queries, normal 2, medium 3, high and ultra 4
 - plan reason in the trace.
+- pending: mannual check after setup nightshift api
