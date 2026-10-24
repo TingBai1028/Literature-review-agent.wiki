@@ -16,3 +16,6 @@ Provider and model:
 - model: nemotron-3-ultra-550b-a55b, as super is not avaible through nightshift
 - one capable model to get a baseline that works, then -> cheaper, faster model later in the optimisation stage.
 - possible second model: grading agent (critic)
+
+Not using school account in retriever, reasons:
+- publisher licences usually forbid systematic or automated downloading.
