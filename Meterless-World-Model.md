@@ -1,0 +1,11 @@
+- Done by 10.24 4pm
+- Ported the official reference to python
+- event log with an audit trail
+- stable ids
+- duplicate-name detection
+- standard ingest pipeline
+- connected to our agents
+- each run, each planning attempt starts a clean map
+- papers, authors, clusters, gaps are entities. Connections are relationships, grades are facts, hence redo one's grade replaces the earlier one while keeping history.
+- every write records which agent made it
+- later agent can read from it
