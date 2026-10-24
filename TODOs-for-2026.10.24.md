@@ -1,5 +1,5 @@
 8am
-- Nightshift setup 
+- Nightshift setup (Done)
 - planner (Done)
 - retriever, try best to finish before noon(12pm) (Done)
 - break
@@ -8,7 +8,7 @@
 - clusterer
 - grading agent
 - connection finder
-- Zetaris
+- Zetaris (Done setup in my machine, wrote setup guide)
 
 Pending(Unallocated): 
 - gap finder
