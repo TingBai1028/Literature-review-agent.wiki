@@ -1,0 +1,5 @@
+- Done configuration + write data layer at 10.24 3pm
+- The retriever writes each run's papers to small postgres database, 
+- zetaries serves that database as the data source
+- Every later agent reads papers through zetaris sql
+- if zetaris fails mid run, then the run continues on teh in memory copy of the papers.
