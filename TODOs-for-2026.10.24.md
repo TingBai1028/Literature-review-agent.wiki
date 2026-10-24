@@ -9,6 +9,7 @@
 - grading agent
 - connection finder
 - Zetaris (Done setup in my machine, wrote setup guide)
+- world models by meterless
 
 Pending(Unallocated): 
 - gap finder
