@@ -1,7 +1,7 @@
 8am
-- Nightshift setup
-- planner
-- retriever, try best to finish before noon(12pm)
+- Nightshift setup 
+- planner (Done)
+- retriever, try best to finish before noon(12pm) (Done)
 - break
 
 2pm
