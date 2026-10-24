@@ -13,5 +13,4 @@
 
 Pending(Unallocated): 
 - gap finder
-- meterless engine
 - frontend
